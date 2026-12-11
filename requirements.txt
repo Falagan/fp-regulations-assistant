@@ -1,0 +1,7 @@
+# The same direct dependencies as pyproject.toml, with minimum versions.
+httpx>=0.28
+pandas>=3.0
+pyarrow>=20
+pytest>=9.0
+jupyter
+

@@ -3,5 +3,7 @@ __pycache__/
 .pytest_cache/
 .ipynb_checkpoints/
 .env
+.env.*
+!*.example
 # Downloaded norms, the table of articles, the queue database: rebuilt by the code
 data/

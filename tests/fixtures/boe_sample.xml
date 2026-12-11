@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<response>
+  <status><code>200</code><text>ok</text></status>
+  <data>
+    <texto>
+      <bloque id="pr" tipo="preambulo" titulo="[preambulo]">
+        <version id_norma="BOE-A-2099-1" fecha_publicacion="20990101" fecha_vigencia="20990102">
+          <p class="parrafo">Preámbulo sin reglas.</p>
+        </version>
+      </bloque>
+      <bloque id="ci" tipo="encabezado" titulo="CAPÍTULO I">
+        <version id_norma="BOE-A-2099-1" fecha_publicacion="20990101" fecha_vigencia="20990102">
+          <p class="capitulo_num">CAPÍTULO I</p>
+        </version>
+      </bloque>
+      <bloque id="a1" tipo="precepto" titulo="Artículo&#160;1">
+        <version id_norma="BOE-A-2099-1" fecha_publicacion="20990101" fecha_vigencia="20230723">
+          <p class="articulo">Artículo&#160;1. Convocatorias.</p>
+          <p class="parrafo">1. Cada módulo tendrá dos convocatorias anuales.</p>
+        </version>
+        <version id_norma="BOE-A-2099-2" fecha_publicacion="20240701" fecha_vigencia="20240711">
+          <p class="articulo">Artículo&#160;1. Convocatorias.</p>
+          <p class="parrafo">1. Cada módulo podrá tener una o dos convocatorias anuales.</p>
+          <blockquote>
+            <p class="nota_pie">Se modifica por el art. único.1 del Real Decreto 2/2099.</p>
+            <p class="parrafo">Téngase en cuenta que se declara la nulidad del apartado 2 por Sentencia del TC 1/2099.</p>
+          </blockquote>
+        </version>
+      </bloque>
+      <bloque id="a1-2" tipo="precepto" titulo="Artículo&#160;10">
+        <version id_norma="BOE-A-2099-1" fecha_publicacion="20990101" fecha_vigencia="20230723">
+          <p class="articulo">Artículo&#160;10. Requisitos.</p>
+          <p class="parrafo">a) Tener dieciséis años.</p>
+          <p class="parrafo">b) Haber superado la formación en prevención de riesgos laborales.</p>
+        </version>
+      </bloque>
+      <bloque id="a1-3" tipo="precepto" titulo="Artículo&#160;11">
+        <version id_norma="BOE-A-2099-1" fecha_publicacion="20990101" fecha_vigencia="20230723">
+          <p class="articulo">Artículo&#160;11. Disposición derogada.</p>
+          <p class="parrafo">Texto original.</p>
+        </version>
+        <version id_norma="BOE-A-2099-3" fecha_publicacion="20250101" fecha_vigencia="20250102">
+          <p class="articulo">Artículo&#160;11.</p>
+          <p class="parrafo">(Sin contenido)</p>
+        </version>
+      </bloque>
+      <bloque id="da" tipo="precepto" titulo="Disposición adicional primera">
+        <version id_norma="BOE-A-2099-1" fecha_publicacion="20990101" fecha_vigencia="20230723">
+          <p class="articulo">Disposición adicional primera.</p>
+          <p class="parrafo">Una disposición sin título, que modifica otra norma:</p>
+          <blockquote>
+            <p class="articulo">«Artículo 7. Texto insertado en otra norma.»</p>
+          </blockquote>
+        </version>
+      </bloque>
+      <bloque id="fi" tipo="firma" titulo="[firma]">
+        <version id_norma="BOE-A-2099-1" fecha_publicacion="20990101" fecha_vigencia="20990102">
+          <p class="firma_rey">FIRMA</p>
+        </version>
+      </bloque>
+    </texto>
+  </data>
+</response>

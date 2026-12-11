@@ -1,0 +1,40 @@
+{
+  "status": {
+    "code": "200",
+    "text": "ok"
+  },
+  "data": [
+    {
+      "fecha_actualizacion": "20261127T135939Z",
+      "identificador": "BOE-A-2023-16889",
+      "ambito": {
+        "codigo": "1",
+        "texto": "Estatal"
+      },
+      "departamento": {
+        "codigo": "9563",
+        "texto": "Ministerio de Educación y Formación Profesional"
+      },
+      "rango": {
+        "codigo": "1340",
+        "texto": "Real Decreto"
+      },
+      "fecha_disposicion": "20230718",
+      "numero_oficial": "659/2023",
+      "titulo": "Real Decreto 659/2023, de 18 de julio, por el que se desarrolla la ordenación del Sistema de Formación Profesional.",
+      "diario": "Boletín Oficial del Estado",
+      "fecha_publicacion": "20230722",
+      "diario_numero": "174",
+      "fecha_vigencia": "20230723",
+      "estatus_derogacion": "N",
+      "estatus_anulacion": "N",
+      "vigencia_agotada": "N",
+      "estado_consolidacion": {
+        "codigo": "4",
+        "texto": "Desactualizado"
+      },
+      "url_eli": "https://www.boe.es/eli/es/rd/2023/07/18/659",
+      "url_html_consolidada": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-16889"
+    }
+  ]
+}

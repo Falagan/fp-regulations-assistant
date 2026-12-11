@@ -1,0 +1,37 @@
+[project]
+name = "fp-regulations-assistant"
+version = "0.0.0"
+description = "A worked example: an assistant that reads students' messages about vocational-training regulations, finds the articles that answer them, and drafts replies for a teacher to approve"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    # HTTP client for the BOE open-data API
+    "httpx>=0.28",
+    # The table of articles
+    "pandas>=3.0",
+    "pyarrow>=20",
+]
+
+
+[dependency-groups]
+dev = [
+    "pytest>=9.0",
+    "ipykernel>=6.29",
+    "nbconvert>=7.16",
+    "ipywidgets>=8.1",
+]
+
+[tool.uv]
+package = false
+
+
+
+[tool.pytest.ini_options]
+# `regassist` has no __init__.py: this puts the repository root on sys.path.
+pythonpath = ["."]
+testpaths = ["tests"]
+filterwarnings = [
+    "error",
+    # Gradio's app, mounted on the FastAPI app, leaves an event loop and its sockets for the garbage collector
+    "ignore:unclosed:ResourceWarning",
+]

@@ -1,0 +1,24 @@
+# The norms of the corpus. Each one is downloaded from its official publisher and split into articles.
+#
+# source:
+#   boe-consolidated  BOE open-data API, consolidated text split by block, with every version of each block
+#   boe-original      BOE original publication (XML): for norms the consolidated API does not serve (404)
+#   dog-html          Diario Oficial de Galicia, HTML page of the published text
+#
+# step: the version of this repository in which the norm joins the corpus.
+# status / note (optional): what the table says about every article of the norm, when the source can't say it.
+
+[[norm]]
+id = "BOE-A-2022-5139"
+name = "LO 3/2022"
+title = "Ley Orgánica 3/2022, de 31 de marzo, de ordenación e integración de la Formación Profesional"
+source = "boe-consolidated"
+step = "v0.0"
+
+[[norm]]
+id = "BOE-A-2023-16889"
+name = "RD 659/2023"
+title = "Real Decreto 659/2023, de 18 de julio, por el que se desarrolla la ordenación del Sistema de Formación Profesional"
+source = "boe-consolidated"
+step = "v0.0"
+

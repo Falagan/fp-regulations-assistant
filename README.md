@@ -4,6 +4,20 @@ Students and teachers in Galician vocational training (FP) keep asking questions
 
 This repository builds, step by step, an assistant for a teacher who receives students' messages. It reads each message, finds the articles that may answer it, and drafts a reply citing them, which the teacher approves before anything is sent.
 
+## Getting started
+
+1. Fork this repository and clone your fork.
+2. Install the dependencies in `requirements.txt` (`pip install -r requirements.txt`, or uv or conda), and add the ones your own code uses.
+3. Build the table of articles, `data/articles.parquet`, from the root of the repository:
+
+   ```bash
+   python -m regassist.corpus.build
+   ```
+
+   It downloads the two state norms from the BOE's open-data API, one row per wording of each article, and prints how many rows it built and how many are in force. `data/` is not versioned: each clone builds its own. The code's tests run without the network: `pytest`.
+4. Read the two given notebooks: [`00_building_the_table.ipynb`](00_building_the_table.ipynb), how the table is built from the API's answers, and why; and [`00_cleaning_the_inbox.ipynb`](00_cleaning_the_inbox.ipynb), the inbox's problems, how `regassist/inbox.py` handles each, and the categories of messages.
+5. Continue with the steps of the [work plan](WORK_PLAN.md), which says what each step asks and when it opens.
+
 ## The data
 
 ### The norms
@@ -33,7 +47,7 @@ The DOG publishes each norm as one web page and marks no structure in it, and ne
 
 [`inbox/`](inbox/README.md) holds **360 synthetic messages** that students might send to a teacher, in Spanish and Galician, with a few in other languages: an identifier, when it arrived, a pseudonymous sender, the subject and the body. The messages are invented, so no personal data is involved. The file is an export from a mailbox, with the problems such exports have.
 
-**120 messages are labelled** with the articles that answer them: the expected output for those messages. The labels cover only the two state norms: a question that only a Galician norm answers, or that no norm answers, has an empty list.
+**120 messages are labelled** with the articles that answer them and with their category, one of the eight in [`triage/`](triage/README.md): the expected output for those messages. The labels cover only the two state norms: a question that only a Galician norm answers, or that no norm answers, has an empty list.
 
 ## Requirements
 
