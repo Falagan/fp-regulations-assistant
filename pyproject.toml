@@ -10,6 +10,10 @@ dependencies = [
     # The table of articles
     "pandas>=3.0",
     "pyarrow>=20",
+    # The schema of the reader's answer, and its validation
+    "pydantic>=2.10",
+    # Client for any chat-completions endpoint: local (Ollama, LM Studio...) or hosted
+    "openai>=1.60",
 ]
 
 

@@ -2,6 +2,8 @@
 __pycache__/
 .pytest_cache/
 .ipynb_checkpoints/
+# Settings: settings.example.toml is versioned, each clone's own settings.toml is not
+settings.toml
 .env
 .env.*
 !*.example

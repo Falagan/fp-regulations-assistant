@@ -1,0 +1,30 @@
+# Which model the assistant uses. Copy this file to settings.toml (Git ignores it) and change `use`:
+#
+#   use = "mock"    a fixed answer, no model and no network: what the tests use
+#   use = "local"   a model on this computer
+#   use = "hosted"  a model at a provider
+#
+# Switching model is a change of this file, never of the code. Without a settings.toml, the mock runs.
+# A key never goes here: `api_key_env` names the environment variable that holds it, which can be set in .env
+# (also ignored by Git), as HOSTED_API_KEY=... on a line of its own.
+
+use = "mock"
+
+[local]
+# Ollama's chat-completions endpoint. Pull the model first: ollama pull qwen3.5:2b
+base_url = "http://localhost:11434/v1"
+model = "qwen3.5:2b"
+temperature = 0
+reasoning_effort = "none"   # no thinking: faster, and the reader doesn't need it
+timeout_seconds = 180
+
+[hosted]
+# Any provider with a chat-completions endpoint that supports JSON-schema output.
+# Put your provider's endpoint and model name here.
+base_url = "https://api.openai.com/v1"
+model = "gpt-5-mini"
+api_key_env = "HOSTED_API_KEY"
+# temperature = 0          # leave it out for models that only accept their default
+timeout_seconds = 60
+# structured_output = false   # for a server that can't constrain its answer to a schema: the reader then
+                              # relies on the instructions and on validation alone
